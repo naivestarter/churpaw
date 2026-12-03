@@ -1,0 +1,14 @@
+/* SHOP PAGE */
+/* shop */
+.shop{display:grid;grid-template-columns:270px 1fr;gap:2rem;align-items:start}
+.widget{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.25rem;margin-bottom:1.25rem}
+.widget h3{font-size:1rem;padding-bottom:.6rem;border-bottom:2px solid var(--accent);margin-bottom:1rem;display:inline-block}
+.widget form{display:flex;gap:.4rem}.widget ul{list-style:none;margin:0;padding:0}
+.widget li button,.widget li a{width:100%;display:flex;justify-content:space-between;background:none;border:0;padding:.4rem 0;cursor:pointer;font-size:.9rem;text-align:left}
+.widget li button:hover,.widget li button.on,.widget li a:hover,.widget li a.on{color:var(--accent-d);font-weight:600}.widget em{font-style:normal;font-size:.75rem;background:#f3ebe0;border-radius:999px;padding:0 .5rem}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.75rem 1rem;margin-bottom:1.25rem}
+.toolbar p{margin:0}.tb-right{display:flex;gap:.75rem;align-items:center}.tb-right select{width:auto}
+.view button{border:1px solid var(--line);background:#fff;padding:.35rem .6rem;cursor:pointer}.view button.on{background:var(--accent)}
+.pgrid{display:grid;gap:1.25rem}.cols-2{grid-template-columns:repeat(2,1fr)}.cols-3{grid-template-columns:repeat(3,1fr)}.cols-4{grid-template-columns:repeat(4,1fr)}
+
+.widget li a{text-decoration:none;transition:color .25s}

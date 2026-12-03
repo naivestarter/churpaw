@@ -1,0 +1,24 @@
+/* FOOTER — footer, back-to-top (bottom-left), WhatsApp button (bottom-right) */
+/* footer */
+.site-footer{background:var(--ink);color:#d9d3ca;position:relative;margin-top:-1px}
+.wave{height:70px;background:var(--cream);clip-path:ellipse(75% 100% at 40% 0)}
+body.home .wave{background:var(--cream)}
+.perk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;padding:2.5rem 0}
+.perk-grid .ic{width:2.6rem;height:2.6rem;color:var(--accent);margin-bottom:.5rem}.perk-grid h4{color:#fff;margin:0 0 .25rem}.perk-grid p{font-size:.9rem;opacity:.8}
+.fcols{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;padding:1rem 0 2rem}
+.fcols h4{color:#fff}.fcols a,.fcols span{display:block;font-size:.9rem;margin-bottom:.5rem;text-decoration:underline;text-underline-offset:3px;opacity:.9}.fcols span{text-decoration:none}
+.soc{display:flex;gap:.75rem;justify-content:center;color:var(--accent)}.soc a{display:inline;margin:0}.soc .ic{width:1.4rem;height:1.4rem}
+.fbottom{text-align:center;border-top:1px solid rgb(255 255 255/.1);padding:2rem 0;font-size:.85rem}
+.pay{display:flex;gap:.5rem;justify-content:center;margin:1rem 0}.pay span{background:#fff;color:#1a3a8a;font-weight:700;font-size:.7rem;padding:.3rem .6rem;border-radius:4px}
+.to-top{position:fixed;left:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;background:var(--accent);display:grid;place-items:center;z-index:40;color:#1d1206}
+
+/* WhatsApp quick-contact button (bottom-right) */
+.wa{position:fixed;right:1rem;bottom:1rem;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;text-decoration:none;box-shadow:0 8px 22px rgb(37 211 102/.45);transition:transform .25s var(--ease,ease),box-shadow .25s var(--ease,ease)}
+.wa svg{width:30px;height:30px}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25d366;z-index:-1;animation:waPulse 2.4s ease-out infinite}
+.wa:hover{transform:scale(1.08);box-shadow:0 12px 28px rgb(37 211 102/.55)}
+.wa-tip{position:absolute;right:calc(100% + .75rem);top:50%;transform:translate(8px,-50%);background:var(--ink);color:#fff;font-size:.8rem;font-weight:500;white-space:nowrap;padding:.4rem .75rem;border-radius:8px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,transform .25s,visibility 0s .25s}
+.wa:hover .wa-tip,.wa:focus-visible .wa-tip{opacity:1;visibility:visible;transform:translate(0,-50%);transition-delay:0s}
+@keyframes waPulse{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.6);opacity:0}}
+@media(hover:none){.wa-tip{display:none}}
+@media(prefers-reduced-motion:reduce){.wa::before{animation:none;display:none}}

@@ -1,0 +1,1 @@
+@props(['href', 'label'])@if(\App\Support\Cms::editing())<a class="cms-manage cms-ui" href="{{ $href }}" target="_blank" rel="noopener">{{ $label }} <span aria-hidden="true">↗</span></a>@endif

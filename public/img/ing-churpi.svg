@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img">
+<ellipse cx="150" cy="196" rx="110" ry="10" fill="#000" opacity=".08"/>
+<g stroke="#b86d2d" stroke-width="2">
+<rect x="40" y="120" width="160" height="26" rx="10" fill="#d98a3f" transform="rotate(-38 120 133)"/>
+<rect x="70" y="150" width="150" height="24" rx="10" fill="#c97a32" transform="rotate(-18 145 162)"/>
+<rect x="110" y="70" width="150" height="26" rx="10" fill="#e39a4c" transform="rotate(22 185 83)"/>
+<rect x="100" y="112" width="150" height="26" rx="10" fill="#d98a3f" transform="rotate(12 175 125)"/>
+<rect x="60" y="92" width="130" height="22" rx="9" fill="#cf8236" transform="rotate(-62 125 103)"/></g>
+<g fill="#f2b872" opacity=".55"><rect x="118" y="80" width="110" height="6" rx="3" transform="rotate(22 173 83)"/><rect x="108" y="120" width="110" height="6" rx="3" transform="rotate(12 163 123)"/></g></svg>

@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "ceramic-bowl",
+    "name": "Artisan Crafted Ceramic Pet Bowl – Sky Stripe",
+    "price": 35.0,
+    "compare_price": 49.0,
+    "categories": [
+      "Pet Bowls",
+      "Pet Care"
+    ],
+    "image": "img/product-ceramic-bowl.jpg",
+    "featured": true,
+    "sort": 0,
+    "description": "A weighty, hand-glazed ceramic bowl with a sky-blue stripe. The wide, stable base stops sliding at mealtimes, and the smooth glaze is dishwasher safe and easy to keep spotless."
+  },
+  {
+    "slug": "plush-calming",
+    "name": "Cloud Comfort Plush Calming Pet Bed",
+    "price": 59.99,
+    "compare_price": null,
+    "categories": [
+      "Pet Beds",
+      "Dogs",
+      "Cats"
+    ],
+    "image": "img/product-plush-calming.jpg",
+    "featured": true,
+    "sort": 1,
+    "description": "A deep, cloud-soft bed with raised edges that help anxious pets feel safe. The plush cover is removable and machine washable, and the base stays supportive night after night."
+  },
+  {
+    "slug": "grooming-kit",
+    "name": "Premium Pet Grooming Kit – Essential Care Collection",
+    "price": 89.99,
+    "compare_price": null,
+    "categories": [
+      "Pet Care",
+      "Dogs",
+      "Cats"
+    ],
+    "image": "img/product-grooming-kit.jpg",
+    "featured": true,
+    "sort": 2,
+    "description": "Everything for a calm at-home groom in one tidy case: a gentle detangling comb, a soft brush and care tools chosen to be kind to skin and coat."
+  },
+  {
+    "slug": "elegance-stroll",
+    "name": "The \"Elegance Stroll\" Leather Leash & Collar Set",
+    "price": 75.0,
+    "compare_price": 85.0,
+    "categories": [
+      "Leashes & Collars",
+      "Dogs"
+    ],
+    "image": "img/product-elegance-stroll.jpg",
+    "featured": true,
+    "sort": 3,
+    "description": "A matching leash and collar in supple leather with warm brass fittings. Made to soften and age beautifully, and comfortable on walks of any length."
+  },
+  {
+    "slug": "alpine-sweater",
+    "name": "The Alpine Comfort Wool Dog Sweater – Classic Knit",
+    "price": 39.99,
+    "compare_price": null,
+    "categories": [
+      "Dog Apparel",
+      "Dogs"
+    ],
+    "image": "img/product-alpine-sweater.jpg",
+    "featured": true,
+    "sort": 4,
+    "description": "A classic chunky knit that keeps small and short-coated dogs warm on cold walks. Stretchy, breathable wool-blend yarn with a leash opening on the back."
+  },
+  {
+    "slug": "training-kit",
+    "name": "The Canine Companion Training Kit – Essential Edition",
+    "price": 74.99,
+    "compare_price": null,
+    "categories": [
+      "Dog Training",
+      "Dogs"
+    ],
+    "image": "img/product-training-kit.jpg",
+    "featured": true,
+    "sort": 5,
+    "description": "A starter set for confident, positive training: clicker, treat pouch and a short guide to your first week of cues. Simple tools, friendly results."
+  },
+  {
+    "slug": "cloud-nine",
+    "name": "The Cloud Nine Cozy Pet Bed – Chunky Knit Comfort",
+    "price": 79.99,
+    "compare_price": null,
+    "categories": [
+      "Pet Beds",
+      "Dogs",
+      "Cats"
+    ],
+    "image": "img/product-cloud-nine.jpg",
+    "featured": true,
+    "sort": 6,
+    "description": "A chunky, hand-knit style bed that feels like sleeping on a cloud. The generous filling keeps its shape, and the cover lifts off for washing."
+  },
+  {
+    "slug": "tug-toy",
+    "name": "The Kinship Tug Toy – Natural Beechwood & Cotton Rope",
+    "price": 24.99,
+    "compare_price": null,
+    "categories": [
+      "Tug Toys",
+      "Dogs"
+    ],
+    "image": "img/product-tug-toy.jpg",
+    "featured": true,
+    "sort": 7,
+    "description": "A tug toy built to be played with: smooth natural beechwood handle and thick cotton rope, with no plastic and no dyes. Strong for games, gentle on teeth."
+  },
+  {
+    "slug": "harness",
+    "name": "The Wanderlust Dog Harness – Premium Comfort & Style",
+    "price": 69.99,
+    "compare_price": null,
+    "categories": [
+      "Leashes & Collars",
+      "Dogs"
+    ],
+    "image": "img/product-harness.jpg",
+    "featured": false,
+    "sort": 8,
+    "description": "A padded, no-pull harness that spreads pressure across the chest instead of the neck. Adjustable at four points with a quick-release buckle for easy on and off."
+  },
+  {
+    "slug": "water-bottle",
+    "name": "Wanderlust Pet Travel Water Bottle",
+    "price": 49.99,
+    "compare_price": null,
+    "categories": [
+      "Water Bottles",
+      "Pet Care",
+      "Dogs"
+    ],
+    "image": "img/product-water-bottle.jpg",
+    "featured": false,
+    "sort": 9,
+    "description": "A leak-proof travel bottle with a fold-out drinking tray, so thirsty pets can drink on the go without a separate bowl. Easy to clean, easy to carry."
+  }
+]

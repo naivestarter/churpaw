@@ -1,0 +1,3 @@
+@php
+$crumbs = $crumbs ?? '<a href="'.route('home').'">Home</a><span>›</span><span>'.e(\App\Support\Cms::get($k.'.hero.title') ?? $title).'</span>';
+@endphp<section class="page-hero"><div class="ph-bg"><x-cms.img :key="$k.'.hero.image'" src="img/page-hero.jpg" data-ph="Page banner" /></div><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">{!! $crumbs !!}</nav>@if($editableTitle ?? true)<x-cms.t :key="$k.'.hero.title'" tag="h1">{{ $title }}</x-cms.t>@else<h1>{{ $title }}</h1>@endif</div></section>

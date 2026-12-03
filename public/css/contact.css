@@ -1,0 +1,18 @@
+/* CONTACT PAGE + FAQ */
+/* contact */
+.cgrid{display:grid;grid-template-columns:1.7fr 1fr;gap:1.5rem}
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,3vw,2rem)}
+.box label{display:block;font-weight:500;font-size:.9rem;margin-bottom:1rem}.box label input,.box label textarea{margin-top:.35rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.cinfo{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem}.cinfo li{display:flex;gap:1rem;font-size:.92rem}
+.faq{text-align:left;margin-top:2rem}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:.8rem}
+summary{cursor:pointer;font-weight:600;padding:1.1rem 1.25rem;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}details[open] summary::after{content:"–"}
+details p{padding:0 1.25rem;color:var(--muted)}
+.dl{display:grid;grid-template-columns:90px 1fr;gap:.6rem 1rem;font-size:.92rem}.dl dt{font-weight:700}.dl dd{margin:0}
+
+/* server-side validation + honeypot */
+.err{display:block;color:#b42318;font-size:.85rem;margin:.3rem 0 0;font-weight:400}
+.box input[aria-invalid=true],.box textarea[aria-invalid=true]{border-color:#b42318}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1e3cf"/><stop offset="1" stop-color="#f9efe0"/></linearGradient></defs><rect width="1200" height="800" fill="url(#bg)"/><circle cx="960" cy="192" r="88" fill="#e8b04a" opacity=".85"/>
+  <ellipse cx="240" cy="816" rx="840" ry="256" fill="#e4cba6"/><ellipse cx="1020" cy="848" rx="720" ry="240" fill="#d4b685"/><g transform="translate(600 380) rotate(0) scale(1.2)">
+  <ellipse cx="0" cy="150" rx="96" ry="70" fill="#d6c3a8"/>
+  <path d="M-78 -52l-4 -72 58 42zM78 -52l4 -72-58 42z" fill="#d6c3a8"/>
+  <path d="M-70 -62l-1 -42 32 24zM70 -62l1 -42-32 24z" fill="#f6c9c0"/>
+  <ellipse cx="0" cy="0" rx="92" ry="80" fill="#d6c3a8"/>
+  <path d="M-60 -50q10 -20 24 -4M60 -50q-10 -20 -24 -4" stroke="#b79f80" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="-36" cy="-6" rx="13" ry="16" fill="#7fa078"/><ellipse cx="36" cy="-6" rx="13" ry="16" fill="#7fa078"/>
+  <ellipse cx="-36" cy="-6" rx="4" ry="13" fill="#2d2d30"/><ellipse cx="36" cy="-6" rx="4" ry="13" fill="#2d2d30"/>
+  <path d="M-8 24h16l-8 10z" fill="#f6c9c0"/><path d="M0 34q-10 12 -22 4M0 34q10 12 22 4" stroke="#2d2d30" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M-96 18h-62M-96 34l-56 14M96 18h62M96 34l56 14" stroke="#2d2d30" stroke-width="3" opacity=".5" stroke-linecap="round"/></g><g transform="translate(220 600) rotate(-12) scale(1.4)"><ellipse cx="0" cy="22" rx="30" ry="26" fill="#fff" opacity="0.4"/><ellipse cx="-34" cy="-8" rx="11" ry="15" fill="#fff" opacity="0.4"/><ellipse cx="-12" cy="-26" rx="11" ry="16" fill="#fff" opacity="0.4"/><ellipse cx="12" cy="-26" rx="11" ry="16" fill="#fff" opacity="0.4"/><ellipse cx="34" cy="-8" rx="11" ry="15" fill="#fff" opacity="0.4"/></g><g transform="translate(1000 220) rotate(14) scale(1.2)"><ellipse cx="0" cy="22" rx="30" ry="26" fill="#fff" opacity="0.4"/><ellipse cx="-34" cy="-8" rx="11" ry="15" fill="#fff" opacity="0.4"/><ellipse cx="-12" cy="-26" rx="11" ry="16" fill="#fff" opacity="0.4"/><ellipse cx="12" cy="-26" rx="11" ry="16" fill="#fff" opacity="0.4"/><ellipse cx="34" cy="-8" rx="11" ry="15" fill="#fff" opacity="0.4"/></g></svg>

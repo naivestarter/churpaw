@@ -1,0 +1,69 @@
+[
+  {
+    "slug": "hello-world",
+    "title": "Hello world!",
+    "date": "2026-11-15",
+    "image": "img/blog-1.jpg",
+    "tags": ["News", "Lifestyle"],
+    "excerpt": "Meet Churpaw: why we started, what we make, and what's coming next for pets and the people who love them.",
+    "body": [
+      "<p>Welcome to the Churpaw journal. We started Churpaw for a simple reason: the pet products we wanted for our own animals either looked dull, fell apart within a season, or were made without much thought for the animals using them.</p>",
+      "<h2>What we make</h2>",
+      "<p>Every Churpaw piece is designed with veterinarians and tested at home by real pets before it reaches the shop. That means beds with proper support, collars that don't chafe, and toys that survive an enthusiastic Tuesday afternoon.</p>",
+      "<blockquote>Every pet deserves comfort, care and a little luxury.</blockquote>",
+      "<h2>What to expect here</h2>",
+      "<p>In this journal you'll find care guides, behind-the-scenes stories from our studio and practical advice from the vets and trainers we work with. New posts land every couple of weeks.</p>",
+      "<p>Thank you for being here. Pull up a chair (or a plush calming bed) and stay a while.</p>"
+    ]
+  },
+  {
+    "slug": "designing-with-dogs",
+    "title": "Designing with Dogs",
+    "date": "2026-11-12",
+    "image": "img/blog-2.jpg",
+    "tags": ["Lifestyle", "Dogs"],
+    "excerpt": "How living with a dog changes the way you choose furniture, fabrics and layouts, without giving up style.",
+    "body": [
+      "<p>A home that works for a dog doesn't have to look like a kennel. With a few considered choices you can keep the space calm, stylish and genuinely comfortable for everyone who lives there, including the one with four legs.</p>",
+      "<h2>Start with the floor</h2>",
+      "<p>Dogs spend most of their day close to the ground, so flooring and rugs matter most. Look for tight weaves and washable textiles that hide fur and forgive muddy paws. Avoid slick surfaces near the spots where your dog likes to rush, such as doors and hallways.</p>",
+      "<h2>Give them a place of their own</h2>",
+      "<p>A bed in a quiet corner, away from the busiest walkway, gives your dog somewhere to retreat. Choose a bed with a removable cover so it can be washed regularly, and pick a colour that sits comfortably with the rest of the room.</p>",
+      "<h2>Hide the clutter</h2>",
+      "<p>Leashes, toys and grooming tools add up. A basket by the door and a closed drawer for the brushes keep things tidy without making a fuss.</p>"
+    ]
+  },
+  {
+    "slug": "the-seasonal-shed",
+    "title": "The Seasonal Shed",
+    "date": "2026-11-08",
+    "image": "img/blog-3.jpg",
+    "tags": ["Pet Care", "Dogs"],
+    "excerpt": "Why coats change with the seasons, and the simple grooming routine that keeps shedding under control.",
+    "body": [
+      "<p>If your home suddenly looks like it's been dusted in fur, you're not imagining it. Most dogs and cats shed more heavily in spring and autumn as their coats adjust to the changing temperature.</p>",
+      "<h2>Why it happens</h2>",
+      "<p>Shedding is driven by daylight and temperature. As days shorten, a thicker winter coat grows in and the old one falls out. In spring the process reverses.</p>",
+      "<h2>A routine that helps</h2>",
+      "<p>Brush little and often rather than rarely and for a long time. Five minutes a day with the right brush removes loose hair before it reaches your sofa, and spreads natural oils through the coat. Bathe only when needed, as too many baths can dry the skin.</p>",
+      "<p>Good food matters as well: a diet rich in omega fatty acids supports a healthy coat. If shedding is sudden, patchy or comes with itching, check in with your vet.</p>"
+    ]
+  },
+  {
+    "slug": "the-silent-language",
+    "title": "The Silent Language",
+    "date": "2026-11-03",
+    "image": "img/blog-4.jpg",
+    "tags": ["Behavior", "Dogs"],
+    "excerpt": "Tails, ears and posture: learning to read what your dog is telling you, long before the barking starts.",
+    "body": [
+      "<p>Dogs say a great deal without making a sound. Learning to read their body language makes training easier, reduces stress and helps you spot trouble early.</p>",
+      "<h2>It's not just the tail</h2>",
+      "<p>A wagging tail doesn't always mean a happy dog. Look at the whole picture: a loose, wiggly body and soft eyes signal relaxed friendliness, while a stiff body with a high, fast wag can mean excitement edging towards tension.</p>",
+      "<h2>Signals worth knowing</h2>",
+      "<p>Yawning out of context, lip licking and turning the head away are all ways a dog says \"this is a lot\". Ears pinned back and a tucked tail suggest fear. When you notice these, give your dog space rather than asking for more interaction.</p>",
+      "<blockquote>Listening to the quiet signals means you rarely have to deal with the loud ones.</blockquote>",
+      "<p>Spend a week simply watching your dog in different situations. You'll be surprised how much they've been telling you all along.</p>"
+    ]
+  }
+]

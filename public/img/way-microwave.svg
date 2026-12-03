@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img">
+<rect x="50" y="34" width="200" height="124" rx="14" fill="#8c1c2b"/>
+<rect x="64" y="48" width="118" height="96" rx="8" fill="#a8283a"/><rect x="64" y="48" width="118" height="96" rx="8" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+<text x="123" y="84" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="26" fill="#fff">45 sec</text>
+<path d="M92 118h62a8 8 0 0 1 8 8v4H84v-4a8 8 0 0 1 8-8z" fill="#5c0f1b"/>
+<g fill="#fff" opacity=".85"><rect x="196" y="50" width="42" height="18" rx="3"/><rect x="196" y="76" width="18" height="12" rx="2"/><rect x="220" y="76" width="18" height="12" rx="2"/><rect x="196" y="94" width="18" height="12" rx="2"/><rect x="220" y="94" width="18" height="12" rx="2"/><rect x="196" y="112" width="18" height="12" rx="2"/><rect x="220" y="112" width="18" height="12" rx="2"/></g>
+<rect x="66" y="158" width="26" height="8" rx="3" fill="#5c0f1b"/><rect x="208" y="158" width="26" height="8" rx="3" fill="#5c0f1b"/></svg>
